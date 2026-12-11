@@ -119,3 +119,8 @@ footer a { color: var(--muted); margin-right: 16px; }
   nav a { margin-left: 12px; }
   .brand span { display: none; }
 }
+
+.store-btn { display: inline-block; margin: 22px 0 14px; padding: 13px 26px; border-radius: 12px; background: #fff; color: #1C2276; font-weight: 700; font-size: 17px; text-decoration: none; box-shadow: 0 6px 18px rgba(0,0,0,.25); }
+.store-btn:hover { transform: translateY(-1px); }
+.store-btn-dark { background: #1C2276; color: #fff; margin: 4px 0 0; }
+.hero .store-btn { display: table; margin: 22px auto 14px; }
